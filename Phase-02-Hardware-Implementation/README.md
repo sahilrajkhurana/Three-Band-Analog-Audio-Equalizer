@@ -7,6 +7,22 @@
 ![Domain](https://img.shields.io/badge/Domain-Analog_Electronics-blue)
 ![Project](https://img.shields.io/badge/Project-System_Integration-orange)
 
+## Quick Navigation
+
+[Overview](#project-overview) |
+[Architecture](#system-architecture) |
+[Simulation](#ltspice-simulation) |
+[Hardware](#hardware-implementation) |
+[Contributions](#individual-contribution) |
+[Documentation](#project-documentation)
+
+---
+
+[Phase 1 — Active Filter Design](../Phase-01-Active-Filter-Design/) |
+[Main Project](../README.md)
+
+---
+
 ## Project Overview
 
 This phase focuses on the system integration, circuit
