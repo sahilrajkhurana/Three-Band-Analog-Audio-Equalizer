@@ -107,6 +107,21 @@ The simulation provides a platform for analysing
 the combined frequency response and interactions
 between individual filter channels.
 
+### Integrated Circuit Schematic
+
+![Three-Band Equalizer Schematic](Results/Three-Band-Equalizer-Schematic.png)
+
+*LTspice schematic of the three-band active filter system.*
+
+| Channel | Center Frequency |
+|---|---:|
+| Bass | 100 Hz |
+| Midrange | 1 kHz |
+| Treble | 10 kHz |
+
+[View LTspice Source File](Three-Band-Equalizer-Circuit.asc)
+
+
 ### Simulation File
 
 [View Complete LTspice Circuit](Three-Band-Equalizer-Circuit.asc)
