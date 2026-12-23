@@ -1,4 +1,31 @@
 # Multiple-Feedback Active Band-Pass Filter Design
+### Phase 01 | Electronic Systems Diploma Project | IIT Madras
+
+![LTspice](https://img.shields.io/badge/Simulation-LTspice-red)
+![MATLAB](https://img.shields.io/badge/Analysis-MATLAB-orange)
+![Frequency](https://img.shields.io/badge/Center_Frequency-100_Hz-blue)
+![Filter](https://img.shields.io/badge/Filter-Active_Bandpass-purple)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+## Quick Navigation
+
+[Project Overview](#project-overview) |
+[Academic Background](#academic-background) |
+[Phase 2 — Hardware Implementation](../Phase-02-Hardware-Implementation/) |
+[Main Project](../README.md)
+
+---
+
+## Project Resources
+
+[![Project Report](https://img.shields.io/badge/Project_Report-PDF-red?style=for-the-badge)](Active%20Bandpass%20Filter%20Design%20Report.pdf)
+
+[![LTspice Circuit](https://img.shields.io/badge/LTspice-Circuit-orange?style=for-the-badge)](100Hz-Bandpass-Filter.asc)
+
+[![MATLAB Code](https://img.shields.io/badge/MATLAB-Source_Code-blue?style=for-the-badge)](MATLAB/)
+
+---
+
 
 ## Project Overview
 
