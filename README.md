@@ -25,7 +25,7 @@
 ## Hardware Prototype
 
 <p align="center">
-  <img src="Phase-02-Hardware-Implementation/Hardware/Complete-Equalizer.jpg" width="800" alt="Three-Band Analog Audio Equalizer">
+  <img src="Phase-02-Hardware-Implementation/Hardware/Breadboard-Prototype.jpg" width="800" alt="Three-Band Analog Audio Equalizer">
 </p>
 
 <p align="center">
