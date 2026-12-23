@@ -124,6 +124,19 @@ This development stage provided practical experience
 in translating theoretical circuit designs and
 simulation models into a functional hardware prototype.
 
+### Hardware Prototype
+
+![Hardware Prototype](Hardware/Breadboard-Prototype.jpg)
+
+*Physical implementation of the three-band analog audio equalizer.*
+
+### Experimental Setup
+
+![Experimental Setup](Complete-Equalizer.jpg)
+
+*Setup for hardware testing.*
+
+
 ## Engineering Considerations
 
 The practical implementation involved consideration
