@@ -147,7 +147,7 @@ simulation models into a functional hardware prototype.
 
 ### Experimental Setup
 
-![Experimental Setup](Complete-Equalizer.jpg)
+![Experimental Setup](Hardware/Complete-Equalizer.jpg)
 
 *Setup for hardware testing.*
 
