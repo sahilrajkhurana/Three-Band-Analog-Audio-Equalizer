@@ -22,6 +22,19 @@
 [Skills](#technical-skills) |
 [Documentation](#project-documentation)
 
+## Hardware Prototype
+
+<p align="center">
+  <img src="Phase-02-Hardware-Implementation/Hardware/Complete-Equalizer.jpg" width="800" alt="Three-Band Analog Audio Equalizer">
+</p>
+
+<p align="center">
+  <em>Physical implementation of the three-band analog audio equalizer at IIT Madras.</em>
+</p>
+
+[Explore Hardware Implementation](Phase-02-Hardware-Implementation/)
+
+
 ## Project Overview
 
 Design and development of a three-band analog audio
