@@ -16,6 +16,13 @@
 [Contributions](#individual-contribution) |
 [Documentation](#project-documentation)
 
+## Project Resources
+
+[![Project Report](https://img.shields.io/badge/Project_Report-PDF-red?style=for-the-badge)](Three-Band-Equalizer-Design-Report.pdf)
+
+[![LTspice Circuit](https://img.shields.io/badge/LTspice-Circuit-orange?style=for-the-badge)](Three-Band-Equalizer-Circuit.asc)
+
+
 ---
 
 [Phase 1 — Active Filter Design](../Phase-01-Active-Filter-Design/) |
